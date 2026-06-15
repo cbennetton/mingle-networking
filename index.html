@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mingle Networking — Remember everyone you meet</title>
+<meta name="description" content="Mingle Networking is a private, on-device app for taking notes about the people you meet. Photos, voice notes, locations, and follow-up reminders — all stored on your phone.">
+<style>
+  :root{
+    --bg:#0c0f15; --panel:#141925; --panel2:#1b2130; --ink:#eef2f8; --muted:#9aa6ba;
+    --accent:#5b8cff; --accent2:#34d399; --line:#262d3c;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;}
+  a{color:var(--accent);text-decoration:none;}
+  a:hover{text-decoration:underline;}
+  .wrap{max-width:860px;margin:0 auto;padding:0 22px;}
+
+  /* nav */
+  nav{position:sticky;top:0;z-index:10;background:rgba(12,15,21,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);}
+  nav .wrap{display:flex;align-items:center;gap:18px;height:58px;}
+  .brand{font-weight:700;font-size:17px;margin-right:auto;display:flex;align-items:center;gap:9px;}
+  .dot{width:22px;height:22px;border-radius:7px;background:linear-gradient(135deg,var(--accent),var(--accent2));}
+  nav a.link{color:var(--muted);font-size:14.5px;}
+  nav a.link:hover{color:var(--ink);text-decoration:none;}
+
+  /* hero */
+  header.hero{padding:74px 0 60px;background:radial-gradient(800px 400px at 70% -10%,rgba(91,140,255,.18),transparent),linear-gradient(180deg,#10141d,#0c0f15);text-align:center;border-bottom:1px solid var(--line);}
+  .hero h1{font-size:42px;line-height:1.12;margin:0 0 16px;letter-spacing:-.5px;}
+  .hero h1 span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent;}
+  .hero p{font-size:19px;color:var(--muted);max-width:560px;margin:0 auto 26px;}
+  .badge{display:inline-block;background:var(--panel2);border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:6px 15px;font-size:13px;}
+
+  section{padding:56px 0;border-bottom:1px solid var(--line);}
+  h2{font-size:27px;margin:0 0 8px;letter-spacing:-.3px;}
+  .lead{color:var(--muted);margin:0 0 30px;font-size:16px;}
+
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;}
+  @media(max-width:620px){.grid{grid-template-columns:1fr;} .hero h1{font-size:33px;}}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px;}
+  .card .ico{font-size:24px;margin-bottom:8px;}
+  .card h3{margin:0 0 5px;font-size:16.5px;}
+  .card p{margin:0;color:var(--muted);font-size:14.5px;}
+
+  .privacy-callout{background:linear-gradient(135deg,rgba(52,211,153,.1),rgba(91,140,255,.08));border:1px solid var(--line);border-radius:14px;padding:24px;}
+  .privacy-callout strong{color:var(--accent2);}
+
+  .faq{margin-top:6px;}
+  details{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:4px 18px;margin-bottom:10px;}
+  details summary{cursor:pointer;font-weight:600;padding:12px 0;list-style:none;}
+  details summary::-webkit-details-marker{display:none;}
+  details summary::after{content:"+";float:right;color:var(--muted);font-weight:400;}
+  details[open] summary::after{content:"–";}
+  details p{margin:0 0 14px;color:var(--muted);font-size:14.5px;}
+
+  .contact-btn{display:inline-block;background:var(--accent);color:#fff;padding:11px 22px;border-radius:10px;font-weight:600;}
+  .contact-btn:hover{text-decoration:none;opacity:.92;}
+
+  .policy h3{font-size:17px;margin:22px 0 4px;}
+  .policy ul{color:var(--muted);}
+  .policy p{color:var(--muted);}
+  .updated{color:#6c7689;font-size:13.5px;}
+
+  footer{padding:34px 0 60px;text-align:center;color:#6c7689;font-size:13px;}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <div class="brand"><span class="dot"></span>Mingle Networking</div>
+    <a class="link" href="#features">Features</a>
+    <a class="link" href="#support">Support</a>
+    <a class="link" href="#privacy">Privacy</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="badge">🔒 Private by design — nothing leaves your phone</span>
+    <h1>Remember <span>everyone</span><br>you meet.</h1>
+    <p>Mingle Networking is your private memory for the people you meet — snap a photo, dictate a voice note, and never blank on a name again.</p>
+    <a class="contact-btn" href="#features">See what it does ↓</a>
+  </div>
+</header>
+
+<!-- MARKETING -->
+<section id="features">
+  <div class="wrap">
+    <h2>What Mingle does</h2>
+    <p class="lead">Capture who someone is in seconds. Mingle handles the rest.</p>
+    <div class="grid">
+      <div class="card"><div class="ico">📸</div><h3>Snap & remember</h3><p>Capture a photo or business card the moment you meet someone.</p></div>
+      <div class="card"><div class="ico">🎙️</div><h3>Hands-free voice notes</h3><p>Dictate a note and Mingle transcribes it on your device — instantly searchable.</p></div>
+      <div class="card"><div class="ico">📍</div><h3>Where you met</h3><p>Optionally tag the place, so context comes back with the person.</p></div>
+      <div class="card"><div class="ico">🔔</div><h3>Follow-up reminders</h3><p>Gentle nudges to reconnect at the right time, so good contacts don't go cold.</p></div>
+      <div class="card"><div class="ico">👤</div><h3>Into your Contacts</h3><p>Save people to iPhone Contacts so their name appears when they call or email.</p></div>
+      <div class="card"><div class="ico">📇</div><h3>Share your card</h3><p>Hand over your own contact details in a single tap.</p></div>
+    </div>
+    <div style="height:26px"></div>
+    <div class="privacy-callout">
+      <strong>No accounts. No ads. No tracking.</strong>
+      Mingle has no servers and makes no network calls. Everything you record stays on your device, and voice notes are transcribed on-device. Your notes about people are yours alone.
+    </div>
+  </div>
+</section>
+
+<!-- SUPPORT -->
+<section id="support">
+  <div class="wrap">
+    <h2>Support</h2>
+    <p class="lead">Questions, bugs, or feedback? We're happy to help.</p>
+    <p><a class="contact-btn" href="mailto:christopherbennett92@gmail.com?subject=Mingle%20Networking%20Support">Email support</a></p>
+    <div class="faq">
+      <details><summary>Where is my data stored?</summary><p>Entirely on your device. Mingle has no online account and no server, and it never uploads your notes, photos, or voice recordings anywhere.</p></details>
+      <details><summary>Why does the app ask for the microphone / camera / contacts?</summary><p>Only to power the matching feature: the microphone records voice notes, the camera captures photos and business cards, and Contacts access is used only when you choose to import or export a person. Every permission is optional.</p></details>
+      <details><summary>Is voice transcription private?</summary><p>Yes. Transcription runs on your device, so your recordings aren't sent to a server to be processed.</p></details>
+      <details><summary>How do I delete my data?</summary><p>Delete individual people inside the app, or remove the app to erase everything stored on your device.</p></details>
+      <details><summary>What iOS version do I need?</summary><p>iOS 17 or later.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- PRIVACY -->
+<section id="privacy" class="policy">
+  <div class="wrap">
+    <h2>Privacy Policy</h2>
+    <p class="updated">Last updated: 15 June 2026</p>
+    <p>Mingle Networking ("the app") is a personal networking and contact-notes app. This policy explains how the app handles your information. The guiding principle is simple: <strong>your data stays on your device.</strong></p>
+
+    <h3>Information the app handles</h3>
+    <p>Depending on the features you use, this may include:</p>
+    <ul>
+      <li>Names, contact details, and notes you enter about people you meet</li>
+      <li>Photos and business-card images you capture with the camera</li>
+      <li>Voice notes recorded with the microphone, and their on-device transcriptions</li>
+      <li>The location where you met someone, if you choose to add it</li>
+      <li>Contacts you choose to import from, or export to, your iPhone Contacts</li>
+    </ul>
+
+    <h3>How your information is stored</h3>
+    <p>All of this information is stored locally on your device. Mingle contains no analytics, advertising, or tracking software, and it does not send your data to us or to any third party. The developer has no access to your data.</p>
+
+    <h3>Data we collect</h3>
+    <p><strong>None.</strong> Mingle does not collect, transmit, or sell any personal data. Voice transcription is performed on your device.</p>
+
+    <h3>Permissions the app requests</h3>
+    <ul>
+      <li><strong>Camera</strong> — to capture photos and business cards.</li>
+      <li><strong>Microphone</strong> — to record voice notes.</li>
+      <li><strong>Speech Recognition</strong> — to transcribe voice notes on-device.</li>
+      <li><strong>Contacts</strong> — only when you choose to import or export a contact.</li>
+      <li><strong>Location (when in use)</strong> — only when you choose to tag where you met someone.</li>
+    </ul>
+    <p>Each permission is optional and only used for the feature described. You can manage or revoke any permission in Settings &gt; Privacy on your iPhone.</p>
+
+    <h3>Sharing</h3>
+    <p>The app only shares data when you explicitly choose to — for example, exporting a contact card (vCard), creating a calendar invite, or saving someone to your iPhone Contacts. These actions are initiated by you and stay within your own device and accounts.</p>
+
+    <h3>Children</h3>
+    <p>Mingle is not directed at children under 13 and does not knowingly collect data from them.</p>
+
+    <h3>Changes to this policy</h3>
+    <p>If this policy changes, the updated version will be posted at this URL with a new "last updated" date.</p>
+
+    <h3>Contact</h3>
+    <p>Questions about this policy? Contact <a href="mailto:christopherbennett92@gmail.com">christopherbennett92@gmail.com</a>.</p>
+  </div>
+</section>
+
+<footer>
+  © 2026 Christopher Bennett · Mingle Networking · <a href="#support">Support</a> · <a href="#privacy">Privacy</a>
+</footer>
+
+</body>
+</html>
